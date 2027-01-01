@@ -177,7 +177,7 @@ msgstr "Néhány ijesztő rágcsa!\nKérlek adjál neki bőven!\nHiszen nagyra n
 #. wanda-hint
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
-msgstr "Egy arc mi mutat,\nteli fogas kerekekkel.\nvegyél eszközöket,\nvagy évekig elszöszölsz vele!"
+msgstr "Egy arc mi mutat,\nteli fogaskerekekkel.\nvegyél eszközöket,\nvagy évekig elszöszölsz vele!"
 
 #. wilson-hint
 msgctxt "wilson-hint"
