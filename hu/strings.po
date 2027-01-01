@@ -182,5 +182,5 @@ msgstr "Egy arc mi mutat,\nteli fogaskerekekkel.\nvegyél eszközöket,\nvagy é
 #. wilson-hint
 msgctxt "wilson-hint"
 msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
-msgstr "Még egy utolsó túlélő kell nekünk!\nMajdnem készen vagyunk már!\nRövid látogatás mindenkihez,\nés az évnek vége is lesz."
+msgstr "Még egy utolsó túlélő kell nekünk!\nMajdnem készen vagyunk már!\nRövid látogatás mindenkihez,\nés az évet zárjuk győzelemmel."
 
