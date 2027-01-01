@@ -164,12 +164,9 @@ msgstr "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nf
 #. wanda-hint
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
-msgstr "Egy arc mi mutat,\nteli fogas kerekekkel.\nvegyél eszközöket,\nvagy évekig elszöszölsz vele!"
-
-
+msgstr "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 
 #. wilson-hint
 msgctxt "wilson-hint"
 msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
-msgstr "Még egy utolsó túlélő kell nekünk!\nMajdnem készen vagyunk már!\nRövid látogatás mindenkihez,\nés az évszaknak vége is lesz."
-
+msgstr "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
